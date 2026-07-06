@@ -1,0 +1,10 @@
+# other image files
+#.emf
+#.png
+ExoCode/src/.vscode/settings.json
+ExoCode/src/.vs
+.vscode
+.vs
+ExoCode/.vscode
+*/.vs
+Libraries/ArduinoBLE/extras/arduino-ble-parser.py
